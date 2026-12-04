@@ -1,20 +1,58 @@
-# CareCapacity: Hospital Capacity & Appointment Bottleneck Analysis
+CareCapacity – Hospital Bed Capacity Analysis
 
-A beginner-friendly mini-project prototype using synthetic sample data.
+CareCapacity is a Python-based project focused on hospital bed capacity monitoring and analysis. It aims to organize hospital-related data and present useful insights into bed availability and healthcare resource utilization.
 
-## Run locally
-1. Install Python 3.10 or newer.
-2. Open this folder in a terminal.
-3. Run: `python -m pip install -r requirements.txt`
-4. Run: `python -m streamlit run app.py`
-5. Your browser opens the dashboard.
+Overview
 
-## Included
-- Three CSV files in `data/` (appointments, bed capacity, doctor roster)
-- SQLite database (`hospital_capacity.db`, created on first run)
-- Dashboard KPIs and labelled charts
-- Appointment add/view/update/delete
-- Data-quality checks and downloadable cleaned/report CSVs
+Efficient hospital bed management plays an important role in healthcare resource planning. CareCapacity explores how Python and data analysis can be used to understand hospital bed capacity and support better visibility into healthcare resources.
 
-## Important
-All records are synthetic. This is a classroom prototype, not a hospital production system. It gives operational review signals only and does not provide medical advice.
+Key Features
+
+* Hospital bed capacity analysis
+* Data handling and processing using Python
+* Structured storage of project datasets
+* Organized presentation of hospital capacity information
+* Data-driven insights for healthcare resource monitoring
+
+Technologies Used
+
+* Python – Application development and data processing
+* Pandas – Data manipulation and analysis (if used in the application)
+* Streamlit – Application interface (if used in the application)
+
+Project Structure
+
+CareCapacity_Hospital_Project/
+│
+├── app.py
+├── data/
+├── requirements.txt
+└── README.md
+
+Getting Started
+
+1. Clone the repository
+
+git clone https://github.com/tiyashaaghosh/carecapacity-hospital-project.git
+
+2. Navigate to the project directory
+
+cd carecapacity-hospital-project
+
+3. Install dependencies
+
+pip install -r requirements.txt
+
+4. Run the application
+
+python app.py
+
+Project Objective
+
+To explore the use of programming and data analysis in understanding hospital bed capacity, improving resource visibility, and supporting informed healthcare planning.
+
+⸻
+
+Project: CareCapacity – Hospital Bed Capacity Analysis
+Author: Tiyasha Ghosh
+Domain: Healthcare Analytics & Python Development
