@@ -1,0 +1,13 @@
+date,department,bed_capacity,occupied_beds,staffed_beds
+2026-11-24,Cardiology,30,24,21
+2026-11-24,Pediatrics,25,18,16
+2026-11-24,Orthopedics,20,17,15
+2026-11-25,Cardiology,30,28,25
+2026-11-25,Pediatrics,25,22,20
+2026-11-25,Orthopedics,20,19,18
+2026-11-26,Cardiology,30,29,26
+2026-11-26,Pediatrics,25,23,21
+2026-11-26,Orthopedics,20,20,19
+2026-11-27,Cardiology,30,26,23
+2026-11-27,Pediatrics,25,20,18
+2026-11-27,Orthopedics,20,18,16

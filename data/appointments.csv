@@ -1,0 +1,19 @@
+appointment_id,date,scheduled_time,actual_time,department,doctor,status
+A001,2026-11-24,09:00,09:25,Cardiology,Dr. Mehta,Scheduled
+A002,2026-11-24,09:30,10:10,Cardiology,Dr. Mehta,Completed
+A003,2026-11-24,10:00,10:20,Pediatrics,Dr. Shah,Completed
+A004,2026-11-24,10:30,11:05,Orthopedics,Dr. Rao,Completed
+A005,2026-11-24,11:00,11:15,Cardiology,Dr. Mehta,Completed
+A006,2026-11-25,09:00,09:45,Pediatrics,Dr. Shah,Completed
+A007,2026-11-25,09:30,10:00,Orthopedics,Dr. Rao,Completed
+A008,2026-11-25,10:00,10:50,Cardiology,Dr. Mehta,Completed
+A009,2026-11-25,10:30,10:35,Pediatrics,Dr. Shah,Cancelled
+A010,2026-11-26,09:00,09:30,Orthopedics,Dr. Rao,Completed
+A011,2026-11-26,09:30,10:20,Cardiology,Dr. Mehta,Completed
+A012,2026-11-26,10:00,10:40,Pediatrics,Dr. Shah,Completed
+A013,2026-11-26,10:30,11:10,Orthopedics,Dr. Rao,Completed
+A014,2026-11-26,11:00,11:20,Cardiology,Dr. Mehta,Completed
+A015,2026-11-27,09:00,09:40,Pediatrics,Dr. Shah,Completed
+A016,2026-11-27,09:30,10:05,Orthopedics,Dr. Rao,Completed
+A017,2026-11-27,10:00,10:45,Cardiology,Dr. Mehta,Completed
+A018,2026-11-27,10:30,10:55,Pediatrics,Dr. Shah,Completed
